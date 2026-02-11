@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "description": "Learn Node.js",
+    "status": "in-progress",
+    "createdAt": "2026-02-10T15:00:29.055Z",
+    "updatedAt": "2026-02-10T15:02:03.761Z"
+  },
+  {
+    "id": 2,
+    "description": "Build REST API",
+    "status": "done",
+    "createdAt": "2026-02-10T15:00:40.125Z",
+    "updatedAt": "2026-02-10T15:02:03.836Z"
+  },
+  {
+    "id": 3,
+    "description": "Deploy to production server",
+    "status": "todo",
+    "createdAt": "2026-02-10T15:00:40.216Z",
+    "updatedAt": "2026-02-10T15:03:07.882Z"
+  }
+]
